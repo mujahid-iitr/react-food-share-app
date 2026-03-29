@@ -13,7 +13,7 @@ export default function MainHeader() {
       <header className={classes.header}>
         <Link className={classes.logo} href="/">
           <Image src={logoImg} alt="A plate with food on it" priority />
-          NextLevel Food
+          Mohammad Food Share App
         </Link>
 
         <nav className={classes.nav}>
